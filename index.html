@@ -4,14 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MCVSAID — MultiCam Video Stream AI Director</title>
-<meta name="description" content="The cameras you choose, as one synced multi-camera rig for OBS: flagship Android phones bought used, phones on gimbals, and network PTZ cameras with up to 30x optical zoom. Cut by hand or by a local AI director, all on your own computer.">
+<meta name="description" content="An AI director that watches every camera and chooses the shot before your audience sees it, on cameras you choose: used Android phones, phones on gimbals and network PTZ cameras, as one synced rig for OBS. It runs on your own computer, with no cloud service.">
 <meta property="og:title" content="MCVSAID — MultiCam Video Stream AI Director">
-<meta property="og:description" content="The cameras you choose, as one synced multi-camera rig for OBS: flagship Android phones bought used, phones on gimbals, and network PTZ cameras with up to 30x optical zoom. Cut by hand or by a local AI director.">
+<meta property="og:description" content="An AI director that watches every camera and chooses the shot before your audience sees it, on cameras you choose: used Android phones, phones on gimbals and network PTZ cameras, as one synced rig for OBS. It runs on your own computer, with no cloud service.">
 <meta property="og:image" content="https://mcvsaid.com/screenshots/01-show.png">
 <meta property="og:url" content="https://mcvsaid.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MCVSAID">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://mcvsaid.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MCVSAID", "alternateName": "MultiCam Video Stream AI Director", "url": "https://mcvsaid.com/", "applicationCategory": "MultimediaApplication", "operatingSystem": "macOS, Linux, Android", "description": "An AI director that watches every camera and chooses the shot before your audience sees it, on cameras you choose: used Android phones, phones on gimbals and network PTZ cameras, as one synced rig for OBS. It runs on your own computer, with no cloud service.", "image": "https://mcvsaid.com/screenshots/01-show.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free during the private beta"}}</script>
 <script>
 // The sections that moved to pages of their own: an old link to one of them goes on to where it is now.
 (function () {
@@ -39,10 +43,11 @@
 <section class="hero">
   <div class="wrap">
     <p class="eyebrow">MCVSAID · MultiCam Video Stream AI Director</p>
-    <h1>Your choice of cameras. One button. A directed multi-camera show.</h1>
+    <h1>A director that sees every shot before your audience does. On the cameras you choose.</h1>
     <p class="lede">MCVSAID turns used Android phones, phones on gimbals and network PTZ cameras into one synced camera
-      rig for OBS, run from one Mac or Linux computer. Cut the show by hand, or let a vision model on that same computer
-      choose the shots. It needs no cloud service, and the beta is free.</p>
+      rig for OBS, so a music venue, a church or a studio can film a show with one person and one Mac or Linux
+      computer. A vision model on that computer watches every camera and chooses the shots, or you cut by hand. It
+      needs no cloud service, and the beta is free.</p>
     <div class="actions">
       <a class="button" href="https://demo.mcvsaid.com/">Try the demo</a>
       <a class="button ghost" href="#beta">Join the private beta</a>
@@ -58,9 +63,9 @@
     <p class="sub">Most phone multicam tools stop once the feeds reach a switcher. MCVSAID covers the whole chain: setup,
       health, sync, colour, shot choice and edit-ready recordings.</p>
     <div class="points">
-      <a class="point" href="features/#show"><b>No camera operators needed</b><span>A handful of cameras and one computer make a directed multicam show; one person can run it.</span></a>
-      <a class="point" href="cameras/"><b>Your choice of cameras</b><span>A Galaxy S23 for about $280 used, a phone on a gimbal, a 30x PTZ camera for about $1,000, in one show.</span></a>
       <a class="point" href="features/#director"><b>A director that looks first</b><span>The programme runs a few seconds behind, so every cut is seen before it airs. Steer it in plain words.</span></a>
+      <a class="point" href="features/#show"><b>No camera operators needed</b><span>A handful of cameras and one computer make a directed multicam show; one person can run it.</span></a>
+      <a class="point" href="cameras/"><b>Your choice of cameras</b><span>A Galaxy S23 for about $280 used, a phone on a gimbal, a 30x PTZ camera for about $1,000. A three-camera show comes to about $1,700.</span></a>
       <a class="point" href="features/#sync"><b>Lined up before doors open</b><span>Sync, sound and colour matched across every camera, and one list that says what is ready.</span></a>
       <a class="point" href="features/#recordings"><b>The AI's cut is a starting point</b><span>Keep each camera's own file and the edit to re-cut yourself, or have a social cut made at one press.</span></a>
       <a class="point" href="features/#more"><b>Your show, your computer</b><span>The footage and the model stay on it, and nothing is sent to the project.</span></a>
@@ -81,9 +86,9 @@
     </div>
     <p class="sub events-line">Made for the kind of event you film:</p>
     <div class="events">
-      <span>Live music</span><span>Church services</span><span>Podcasts and talk shows</span>
-      <span>Panels and conferences</span><span>Theatre and comedy</span><span>Cooking shows</span>
-      <span>Karaoke nights</span><span>Creator Studio</span>
+      <a href="features/#events">Live music</a><a href="features/#events">Church services</a><a href="features/#events">Podcasts and talk shows</a>
+      <a href="features/#events">Panels and conferences</a><a href="features/#events">Theatre and comedy</a><a href="features/#events">Cooking shows</a>
+      <a href="features/#events">Karaoke nights</a><a href="features/#events">Creator Studio</a>
     </div>
   </div>
 </section>
@@ -94,7 +99,7 @@
     <div class="points doors">
       <a class="point" href="features/"><b>What it does →</b><span>The director, Scene Chat, Stage Shots, robotic cameras, face blur, heat, sync and colour, recordings, social cuts, and each kind of event.</span></a>
       <a class="point" href="cameras/"><b>Choose your cameras →</b><span>The phones, gimbals and PTZ cameras tried so far, what they cost, and the Director View camera.</span></a>
-      <a class="point" href="limits/"><b>What it needs →</b><span>A capable computer, phones used only as cameras, and OBS. What is experimental, and what it doesn't do yet.</span></a>
+      <a class="point" href="limits/"><b>What it needs →</b><span>A capable computer for the AI director, which is optional, phones used only as cameras, and OBS. What is experimental, and what it doesn't do yet.</span></a>
       <a class="point" href="why/"><b>Why MCVSAID →</b><span>What it does that others don't, and how it compares.</span></a>
     </div>
   </div>
