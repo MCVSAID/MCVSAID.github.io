@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MCVSAID — MultiCam Video Stream AI Director</title>
-<meta name="description" content="An AI director that watches every camera and chooses the shot before your audience sees it, on cameras you choose: used Android phones, phones on gimbals and network PTZ cameras, as one synced rig that makes, records and streams the show. It runs on your own computer, with no cloud service.">
-<meta property="og:title" content="MCVSAID — MultiCam Video Stream AI Director">
-<meta property="og:description" content="An AI director that watches every camera and chooses the shot before your audience sees it, on cameras you choose: used Android phones, phones on gimbals and network PTZ cameras, as one synced rig that makes, records and streams the show. It runs on your own computer, with no cloud service.">
+<title>MCVSAID: multi-camera recording and streaming with Android phones</title>
+<meta name="description" content="Record and stream an event from several cameras, run from one computer. MCVSAID uses spare Android phones and network PTZ cameras, cut by hand or by an optional AI director that runs on your own Mac or Linux computer. Free during the private beta.">
+<meta property="og:title" content="MCVSAID: multi-camera recording and streaming with Android phones">
+<meta property="og:description" content="Record and stream an event from several cameras, run from one computer. MCVSAID uses spare Android phones and network PTZ cameras, cut by hand or by an optional AI director that runs on your own Mac or Linux computer. Free during the private beta.">
 <meta property="og:image" content="https://mcvsaid.com/screenshots/01-show.png">
 <meta property="og:url" content="https://mcvsaid.com/">
 <meta property="og:type" content="website">
@@ -15,7 +15,7 @@
 <link rel="canonical" href="https://mcvsaid.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MCVSAID", "alternateName": "MultiCam Video Stream AI Director", "url": "https://mcvsaid.com/", "applicationCategory": "MultimediaApplication", "operatingSystem": "macOS, Linux, Android", "description": "An AI director that watches every camera and chooses the shot before your audience sees it, on cameras you choose: used Android phones, phones on gimbals and network PTZ cameras, as one synced rig that makes, records and streams the show. It runs on your own computer, with no cloud service.", "image": "https://mcvsaid.com/screenshots/01-show.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free during the private beta"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MCVSAID", "alternateName": "MultiCam Video Stream AI Director", "url": "https://mcvsaid.com/", "applicationCategory": "MultimediaApplication", "operatingSystem": "macOS, Linux, Android", "description": "Record and stream an event from several cameras, run from one computer. MCVSAID uses spare Android phones and network PTZ cameras, cut by hand or by an optional AI director that runs on your own Mac or Linux computer. Free during the private beta.", "image": "https://mcvsaid.com/screenshots/01-show.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free during the private beta"}}</script>
 <script>
 // The sections that moved to pages of their own: an old link to one of them goes on to where it is now.
 (function () {
@@ -30,10 +30,11 @@
   <div class="wrap">
     <a class="brand" href="./" aria-label="MCVSAID, MultiCam Video Stream AI Director, home"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/><circle cx="9" cy="12" r="2.5"/></svg><span class="name"><b>MCVSAID</b><span>MultiCam Video Stream AI Director</span></span></a>
     <nav class="links">
+      <a href="multi-camera-recording/">Basics</a>
       <a href="features/">Features</a>
       <a href="cameras/">Cameras</a>
       <a href="limits/">Limits</a>
-      <a href="why/">Why MCVSAID</a>
+      <a href="why/">Why</a>
       <a class="button" href="https://demo.mcvsaid.com/">Try the demo</a>
     </nav>
   </div>
@@ -42,68 +43,78 @@
 <main>
 <section class="hero">
   <div class="wrap">
-    <p class="eyebrow">MCVSAID · MultiCam Video Stream AI Director</p>
-    <h1>A director that sees every shot before your audience does. On the cameras you choose.</h1>
-    <p class="lede">MCVSAID turns used Android phones, phones on gimbals and network PTZ cameras into one synced camera
-      rig, so a music venue, a church or a studio can film a show with one person and one Mac or Linux computer. A
-      vision model on that computer watches every camera and chooses the shots, or you cut by hand, and the programme
-      is made, recorded and streamed there, by MCVSAID's own engine or by OBS. It needs no cloud service, and the beta
-      is free.</p>
+    <h1>Record and stream an event from several cameras, run from one computer.</h1>
+    <p class="lede">MCVSAID turns spare Android phones and network PTZ cameras into a multi-camera setup you run from a
+      browser. Switch between the cameras yourself, or let an optional AI director on your own computer choose the
+      shots. It is in private beta, and free while it is.</p>
     <div class="actions">
       <a class="button" href="https://demo.mcvsaid.com/">Try the demo</a>
       <a class="button ghost" href="#beta">Join the private beta</a>
     </div>
-    <p class="note">The demo is the real dashboard running in your browser with seven simulated cameras. Nothing is connected.</p>
-    <div class="shot"><img src="screenshots/01-show.png" alt="The Show page: every camera streaming, the programme being recorded" width="1280" height="1432"></div>
+    <p class="note">The demo is the dashboard running in your browser with made-up cameras. Nothing is connected.</p>
+    <div class="shot"><img src="screenshots/01-show.png" width="1280" height="1818" alt="The Show page in the demo: the picture going out, every camera beside it, and Scene Chat"></div>
+  </div>
+</section>
+
+<section id="ways">
+  <div class="wrap">
+    <h2>Two ways to use it</h2>
+    <div class="ways">
+      <a class="way" href="multi-camera-recording/"><h3>Just the cameras</h3>
+        <p>Start several phones together, press a button to change angle, and keep a file from each camera to edit later.
+          This is how a new installation starts, with no AI running.</p><span>The basics →</span></a>
+      <a class="way" href="features/#director"><h3>With the AI director</h3>
+        <p>A vision model on your computer looks at every camera a few seconds before viewers do and chooses the shot. You
+          can guide it in plain words, or take over at any time. It needs a more capable computer.</p><span>How the director works →</span></a>
+    </div>
   </div>
 </section>
 
 <section id="glance">
   <div class="wrap">
-    <h2>At a glance</h2>
-    <p class="sub">Most phone multicam tools stop once the feeds reach a switcher. MCVSAID covers the whole chain: setup,
-      health, sync, colour, shot choice and edit-ready recordings.</p>
-    <div class="points">
-      <a class="point" href="features/#director"><b>A director that looks first</b><span>The programme runs a few seconds behind, so every cut is seen before it airs. Steer it in plain words.</span></a>
-      <a class="point" href="features/#show"><b>No camera operators needed</b><span>A handful of cameras and one computer make a directed multicam show; one person can run it.</span></a>
-      <a class="point" href="cameras/"><b>Your choice of cameras</b><span>A Galaxy S23 for about $280 used, a phone on a gimbal, a 30x PTZ camera for about $1,000. A three-camera show comes to about $1,700.</span></a>
-      <a class="point" href="features/#sync"><b>Lined up before doors open</b><span>Sync, sound and colour matched across every camera, and one list that says what is ready.</span></a>
-      <a class="point" href="features/#recordings"><b>The AI's cut is a starting point</b><span>Keep each camera's own file and the edit to re-cut yourself, or have a social cut made at one press.</span></a>
-      <a class="point" href="features/#more"><b>Your show, your computer</b><span>The footage and the model stay on it, and nothing is sent to the project.</span></a>
+    <h2>What it does</h2>
+    <div class="points three">
+      <a class="point" href="features/#show"><b>Runs the cameras together</b><span>Start, stop and check every camera from one page, with a list of anything that needs attention.</span></a>
+      <a class="point" href="features/#sync"><b>Keeps them in step</b><span>Phone pictures are lined up by when they were taken. There are tools for matching sound and colour too.</span></a>
+      <a class="point" href="features/#stage-shots"><b>Switches live</b><span>Cut by hand from a computer or tablet, on a timer, or with the AI director.</span></a>
+      <a class="point" href="features/#recordings"><b>Records for the edit</b><span>The finished video and, if you choose, each camera's own file with the cuts as an edit list.</span></a>
+      <a class="point" href="features/#streaming"><b>Streams</b><span>Send the show to Twitch, YouTube or another service while it records.</span></a>
+      <a class="point" href="features/#more"><b>Stays on your computer</b><span>No cloud service. Your footage goes only where you stream it.</span></a>
     </div>
-    <p class="onward"><a href="features/">Everything it does, with pictures →</a></p>
+    <p class="onward"><a href="features/">All the features, with pictures →</a></p>
   </div>
 </section>
 
 <section id="how">
   <div class="wrap">
     <h2>How it works</h2>
-    <p class="sub">Phones and network cameras send picture and sound to one production computer. The MCVSAID manager
-      on that computer keeps them in step, chooses or takes the shots, and makes the programme in its own engine or in
-      OBS. Everything is run from a browser.</p>
     <div class="steps">
-      <div class="step"><h3>Set up the cameras</h3><p>Factory-reset the phones you set aside, scan a code, and the app installs itself and joins. A network camera is added by its NDI source.</p></div>
-      <div class="step"><h3>Mount them once</h3><p>On stands, rigging or gimbals. Arm, update, colour-match and repair them from the dashboard.</p></div>
-      <div class="step"><h3>Run the show</h3><p>Cut by hand on Stage Shots, or let the director cut and steer it as you go. Record, stream, or both.</p></div>
-    </div>
-    <p class="sub events-line">Made for the kind of event you film:</p>
-    <div class="events">
-      <a href="features/#events">Live music</a><a href="features/#events">Church services</a><a href="features/#events">Podcasts and talk shows</a>
-      <a href="features/#events">Panels and conferences</a><a href="features/#events">Theatre and comedy</a><a href="features/#events">Cooking shows</a>
-      <a href="features/#events">Karaoke nights</a><a href="features/#events">Creator Studio</a>
+      <div class="step"><h3>Set up the cameras</h3><p>Factory-reset the phones you are setting aside and scan a code. The app installs itself and the phone joins your cameras.</p></div>
+      <div class="step"><h3>Put them in place</h3><p>On stands, clamps or gimbals, with power. After that they are looked after from the dashboard.</p></div>
+      <div class="step"><h3>Run the show</h3><p>Choose the shots, or let the director. Record, stream, or both.</p></div>
     </div>
   </div>
 </section>
 
-<section id="more">
+<section id="status">
   <div class="wrap">
-    <h2>The details</h2>
-    <div class="points doors">
-      <a class="point" href="features/"><b>What it does →</b><span>The director, Scene Chat, Stage Shots, robotic cameras, face blur, heat, sync and colour, recordings, social cuts, and each kind of event.</span></a>
-      <a class="point" href="cameras/"><b>Choose your cameras →</b><span>The phones, gimbals and PTZ cameras tried so far, what they cost, and the Director View camera.</span></a>
-      <a class="point" href="limits/"><b>What it needs →</b><span>A capable computer for the AI director, which is optional, phones used only as cameras, and OBS as the fallback. What is experimental, what is new, and what it doesn't do yet.</span></a>
-      <a class="point" href="why/"><b>Why MCVSAID →</b><span>What it does that others don't, and how it compares.</span></a>
+    <h2>Where it stands</h2>
+    <p class="sub">MCVSAID is a beta made by a small project. This is what we can and can't say for it in December 2026.</p>
+    <div class="status">
+      <div><h3>Tried</h3><ul>
+        <li>Six phones and a PTZ camera recorded for three hours in a test, while streaming to Twitch</li>
+        <li>A real cooking show, filmed and then cut for social media</li>
+        <li>Galaxy S23 and Pixel 8 phones, on a MacBook Pro and a Linux laptop</li></ul></div>
+      <div><h3>New or experimental</h3><ul>
+        <li>Recording and streaming without OBS: tested, not yet used at a show</li>
+        <li>Automatic lip sync</li>
+        <li>Phones on gimbals, PTZ control and face blur</li></ul></div>
+      <div><h3>Not there</h3><ul>
+        <li>No iPhone app, and no Windows version</li>
+        <li>Not tested on smaller computers</li>
+        <li>Not a quick install: it takes some technical comfort</li></ul></div>
     </div>
+    <p class="onward"><a href="limits/">What it needs, and its limits →</a> · <a href="cameras/">Which cameras, and what they cost →</a></p>
   </div>
 </section>
 
@@ -140,7 +151,7 @@
 <footer>
   <div class="wrap">
     <span>© MCVSAID, the MultiCam Video Stream AI Director. Private beta, closed source: GitHub has the documentation and signed app builds, not the source. All rights reserved. NDI® is a registered trademark of Vizrt NDI AB. Other product names belong to their owners; MCVSAID is not affiliated with or endorsed by them. Visits are counted by Cloudflare Web Analytics, without cookies.</span>
-    <span><a href="https://demo.mcvsaid.com/">Demo</a> · <a href="features/">Features</a> · <a href="cameras/">Cameras</a> · <a href="limits/">Limits</a> · <a href="why/">Why MCVSAID</a> ·
+    <span><a href="https://demo.mcvsaid.com/">Demo</a> · <a href="multi-camera-recording/">Basics</a> · <a href="features/">Features</a> · <a href="cameras/">Cameras</a> · <a href="limits/">Limits</a> · <a href="why/">Why MCVSAID</a> ·
       <a href="recipes/">Recipes</a> · <a href="timing-strip/">Camera makers</a> · <a href="https://github.com/MCVSAID/mcvsaid-app">Page by page</a> ·
       <a href="https://github.com/MCVSAID">GitHub</a> · <a href="#security">Security</a> · <a href="mailto:hello@mcvsaid.com">hello@mcvsaid.com</a></span>
   </div>

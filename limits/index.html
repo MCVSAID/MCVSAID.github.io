@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What it needs, and what it doesn&#x27;t do yet · MCVSAID</title>
+<title>What it needs, and its limits · MCVSAID</title>
 <meta name="description" content="Said plainly, before you set aside any phones.">
-<meta property="og:title" content="What it needs, and what it doesn&#x27;t do yet · MCVSAID">
+<meta property="og:title" content="What it needs, and its limits · MCVSAID">
 <meta property="og:description" content="Said plainly, before you set aside any phones.">
 <meta property="og:image" content="https://mcvsaid.com/screenshots/01-show.png">
 <meta property="og:url" content="https://mcvsaid.com/limits/">
@@ -22,10 +22,11 @@
   <div class="wrap">
     <a class="brand" href="/" aria-label="MCVSAID, MultiCam Video Stream AI Director, home"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/><circle cx="9" cy="12" r="2.5"/></svg><span class="name"><b>MCVSAID</b><span>MultiCam Video Stream AI Director</span></span></a>
     <nav class="links">
+      <a href="/multi-camera-recording/">Basics</a>
       <a href="/features/">Features</a>
       <a href="/cameras/">Cameras</a>
       <a href="/limits/">Limits</a>
-      <a href="/why/">Why MCVSAID</a>
+      <a href="/why/">Why</a>
       <a class="button" href="https://demo.mcvsaid.com/">Try the demo</a>
     </nav>
   </div>
@@ -35,7 +36,7 @@
 <section class="hero">
   <div class="wrap">
     <p class="eyebrow">Limits</p>
-    <h1>What it needs, and what it doesn't do yet</h1>
+    <h1>What it needs, and its limits</h1>
     <p class="lede">Said plainly, before you set aside any phones.</p>
   </div>
 </section>
@@ -43,9 +44,14 @@
 <section id="honest">
   <div class="wrap">
     <ul class="honest">
-      <li><b>A capable production computer.</b> Tested on a gaming laptop with 32 GB of memory and 16 GB of graphics
-        memory, and on a MacBook Pro with an M5 Pro and 48 GB. Smaller machines haven't been tested yet.</li>
+      <li><b>A capable production computer.</b> Mac (Apple silicon) or Linux; there is no Windows version. Tested on a gaming laptop with 32 GB of memory and
+        16 GB of graphics memory, and on a MacBook Pro with an M5 Pro and 48 GB. We suggest 32 GB with the AI off, and
+        48 GB on a Mac for five or six 4K cameras with it on. Smaller machines haven't been tested.</li>
       <li><b>Dedicated phones.</b> Camera phones must be factory-reset and used only as cameras: the app becomes each phone's device owner.</li>
+      <li><b>A good network.</b> Plug the computer in by cable. A camera on weak Wi-Fi can freeze, or slip behind the
+        others for a moment.</li>
+      <li><b>Some technical comfort.</b> The beta is installed by typing commands, and a first set-up takes time. Rehearse
+        before anything that matters.</li>
       <li><b>Android, network cameras and OBS.</b> Cameras are Android phones or network cameras that send NDI or SRT. The
         programme is made by MCVSAID's own engine or by OBS; keep OBS set up as the fallback, and for a network camera
         over NDI and face blur on the computer, which still need it. Over NDI, a network camera needs the free NDI runtime (from <a href="https://ndi.video/tools/">ndi.video</a>) and the DistroAV plugin in OBS; controlling one has been
@@ -55,16 +61,18 @@
         tried way, and the manager says how sure each timing is.</li>
       <li><b>The programme engine is new.</b> Recording and streaming from MCVSAID's own engine, with OBS closed, was
         first tried in December 2026. In a test it recorded six phones and a PTZ camera for three hours while streaming to
-        a Twitch channel: the stream never dropped, but the sound cut out for short moments, about ten seconds in all.
+        a Twitch channel: the connection held, but the sound cut out for short moments, about ten seconds in all.
         The cause is since fixed and tried in shorter runs. It has not been used at a show, so try it at a rehearsal first.</li>
       <li><b>A few seconds of delay.</b> The programme runs behind real life by design, so the director sees each moment first.</li>
       <li><b>Heat.</b> Recording on the phones while they stream ran them too hot to use in our tests without a cooler.
         Keep each camera's file on the computer instead, or try a cooler and test on your own phones first.</li>
+      <li><b>The AI director makes mistakes.</b> It can pick a dull shot or mishear a spoken call. Most of its use so far has
+        been in tests and cooking shows, so keep someone near the controls.</li>
       <li><b>Experimental parts.</b> Face blur can miss faces. Gimbal and cooler control is MCVSAID's own, not supported
         by their makers, so a firmware update could change it; only the Hohem iSteady X3 and MT3 and the Black Shark
         MagCooler 5 Pro have been tried.</li>
     </ul>
-    <p class="onward"><a href="/why/">Why MCVSAID: what it does that others don't, and how it compares →</a></p>
+    <p class="onward"><a href="/why/">Why MCVSAID, and how it compares →</a></p>
   </div>
 </section>
 
@@ -72,7 +80,7 @@
   <div class="wrap">
     <div class="cta">
       <h2>Try it, or join the private beta</h2>
-      <p class="sub" style="margin:0">The demo is the real dashboard with simulated cameras, in your browser. To join the
+      <p class="sub" style="margin:0">The demo is the dashboard with made-up cameras, in your browser. To join the
         beta, email <a href="mailto:beta@mcvsaid.com">beta@mcvsaid.com</a> with what you film, the computer you would use
         and the phones you could set aside.</p>
       <div class="actions">
@@ -87,7 +95,7 @@
 <footer>
   <div class="wrap">
     <span>© MCVSAID, the MultiCam Video Stream AI Director. Private beta, closed source. All rights reserved. NDI® is a registered trademark of Vizrt NDI AB. Other product names belong to their owners; MCVSAID is not affiliated with or endorsed by them. Visits are counted by Cloudflare Web Analytics, without cookies.</span>
-    <span><a href="https://demo.mcvsaid.com/">Demo</a> · <a href="/features/">Features</a> · <a href="/cameras/">Cameras</a> · <a href="/limits/">Limits</a> · <a href="/why/">Why MCVSAID</a> ·
+    <span><a href="https://demo.mcvsaid.com/">Demo</a> · <a href="/multi-camera-recording/">Basics</a> · <a href="/features/">Features</a> · <a href="/cameras/">Cameras</a> · <a href="/limits/">Limits</a> · <a href="/why/">Why MCVSAID</a> ·
       <a href="/recipes/">Recipes</a> · <a href="/timing-strip/">Camera makers</a> · <a href="https://github.com/MCVSAID/mcvsaid-app">Page by page</a> ·
       <a href="https://github.com/MCVSAID">GitHub</a> · <a href="/#security">Security</a> · <a href="mailto:hello@mcvsaid.com">hello@mcvsaid.com</a></span>
   </div>

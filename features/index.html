@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What it does · MCVSAID</title>
-<meta name="description" content="From a factory-reset phone to an edit-ready recording: what MCVSAID does at each step of a show. Every picture below is from the demonstration manager: made-up cameras and drawn pictures, not a real show.">
-<meta property="og:title" content="What it does · MCVSAID">
-<meta property="og:description" content="From a factory-reset phone to an edit-ready recording: what MCVSAID does at each step of a show. Every picture below is from the demonstration manager: made-up cameras and drawn pictures, not a real show.">
+<title>Features: multi-camera recording, live switching and an optional AI director · MCVSAID</title>
+<meta name="description" content="The everyday parts first, then the AI, then the experimental extras. Where something is new or barely tried, it says so. The pictures come from the demo, with made-up cameras.">
+<meta property="og:title" content="Features: multi-camera recording, live switching and an optional AI director · MCVSAID">
+<meta property="og:description" content="The everyday parts first, then the AI, then the experimental extras. Where something is new or barely tried, it says so. The pictures come from the demo, with made-up cameras.">
 <meta property="og:image" content="https://mcvsaid.com/screenshots/01-show.png">
 <meta property="og:url" content="https://mcvsaid.com/features/">
 <meta property="og:type" content="website">
@@ -22,10 +22,11 @@
   <div class="wrap">
     <a class="brand" href="/" aria-label="MCVSAID, MultiCam Video Stream AI Director, home"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/><circle cx="9" cy="12" r="2.5"/></svg><span class="name"><b>MCVSAID</b><span>MultiCam Video Stream AI Director</span></span></a>
     <nav class="links">
+      <a href="/multi-camera-recording/">Basics</a>
       <a href="/features/">Features</a>
       <a href="/cameras/">Cameras</a>
       <a href="/limits/">Limits</a>
-      <a href="/why/">Why MCVSAID</a>
+      <a href="/why/">Why</a>
       <a class="button" href="https://demo.mcvsaid.com/">Try the demo</a>
     </nav>
   </div>
@@ -36,145 +37,139 @@
   <div class="wrap">
     <p class="eyebrow">Features</p>
     <h1>What it does</h1>
-    <p class="lede">From a factory-reset phone to an edit-ready recording: what MCVSAID does at each step of a show.
-      Every picture below is from the demonstration manager: made-up cameras and drawn pictures, not a real show.</p>
-    <p class="jump"><a href="#show">One press</a> · <a href="#director">The director</a> · <a href="#words">Plain words</a> ·
-      <a href="#stage-shots">Stage Shots</a> · <a href="#robotic">Robotic cameras</a> · <a href="#face-blur">Face blur</a> ·
-      <a href="#heat">Heat</a> · <a href="#sync">Sync, sound and colour</a> · <a href="#recordings">Recordings</a> ·
-      <a href="#social-cuts">Social cuts</a> · <a href="#events">Events</a> · <a href="#more">And more</a></p>
+    <p class="lede">The everyday parts first, then the AI, then the experimental extras. Where something is new or
+      barely tried, it says so. The pictures come from the demo, with made-up cameras.</p>
+    <p class="jump"><a href="#show">Cameras</a> · <a href="#stage-shots">Stage Shots</a> · <a href="#sync">Sync, sound and colour</a> ·
+      <a href="#recordings">Recordings</a> · <a href="#streaming">Streaming</a> · <a href="#heat">Heat</a> ·
+      <a href="#director">The AI director</a> · <a href="#words">Plain words</a> · <a href="#social-cuts">Social cuts</a> ·
+      <a href="#robotic">Gimbals and PTZ</a> · <a href="#face-blur">Face blur</a> · <a href="#events">Events</a> · <a href="#more">And more</a></p>
   </div>
 </section>
 
 <section id="features">
   <div class="wrap">
+    <h2>Running and recording the show</h2>
+    <p class="sub">None of this needs AI.</p>
     <div class="features">
 
       <div class="feature" id="show">
         <div class="text">
-          <h3>Every camera recording or streaming, at one press</h3>
-          <p>The Show page arms, starts and stops every camera together, and one readiness line checks the computer, the
-            programme engine or OBS, the network and every phone, then says what needs attention and how to fix it.</p>
-          <p>A factory-reset phone taps its welcome screen six times, scans a code and joins, with no cable. From then on it
-            revives a frozen picture, rejoins Wi-Fi and holds its battery short of full by itself.</p>
+          <h3>Every camera on one page</h3>
+          <p>Arm, start and stop the cameras together. One line says whether the computer, the network and every phone are ready, and what to do about anything that isn't.</p>
+          <p>A factory-reset phone scans a code and joins, with no cable. After that it tries to look after itself: it restarts a frozen picture, rejoins Wi-Fi and, on phones that allow it, stops charging short of full.</p>
         </div>
-        <div class="shot"><img src="/screenshots/10-add-phone.png" width="1280" height="1754" alt="Adding a phone: a setup code to scan" loading="lazy"></div>
-      </div>
-
-      <div class="feature" id="director">
-        <div class="text">
-          <h3>A director that sees the shot before the audience does</h3>
-          <p>A vision model on your own computer rates every camera from the phones' own pictures, a few seconds ahead of
-            the programme, so it can tell an empty or blurred shot from a good one before cutting to it.</p>
-          <p>Tick a pair of cameras as a favoured split screen and it goes on air side by side whenever both are worth
-            showing. AI is optional: choose none at all, the model alone, or the model plus recognition of consenting
-            performers.</p>
-        </div>
-        <div class="shot"><img src="/screenshots/06-director.png" width="1280" height="2354" alt="The Director page: how shots are chosen" loading="lazy"></div>
-      </div>
-
-      <div class="feature" id="words">
-        <div class="text">
-          <h3>Direct it in plain words, or out loud</h3>
-          <p>Give the director a brief ("stay on whoever is singing; the drums for fills"), then steer it mid-show with
-            Scene Chat: "less on the drums". The log explains every cut.</p>
-          <p>A host can call shots aloud, "cut to the overhead", with speech recognised on the computer and nothing heard
-            sent anywhere or kept.</p>
-        </div>
-        <div class="shot"><img src="/screenshots/24-scene-chat.png" width="1440" height="900" alt="Scene Chat beside the Show page" loading="lazy"></div>
+        <div class="shot close"><img src="/screenshots/01-show.png" width="1280" height="1818" alt="The Show page: the picture going out, every camera, and how the shots are being chosen" loading="lazy"></div>
       </div>
 
       <div class="feature" id="stage-shots">
         <div class="text">
-          <h3>Stage Shots: cut by hand, as the stage stands</h3>
-          <p>The cameras laid out as they stand on the stage, by what they show. Press one to put it on air, or two for a
-            split screen. A room map places each camera and shows the wedge it sees.</p>
-          <p>Share it with a phone in the crowd behind a passcode, or run it from a tablet.</p>
+          <h3>Stage Shots: cut by hand</h3>
+          <p>The cameras are laid out as they stand on the stage. Press one to put it on air, or pick two to nine for a split screen.</p>
+          <p>It works on a tablet, and you can share it with a phone in the room behind a passcode. One switch says who is choosing: you, simple rules such as a timer, or the AI.</p>
         </div>
-        <div class="shot"><img src="/screenshots/04-stage-shots.png" width="1280" height="1130" alt="Stage Shots: the cameras laid out as on the stage" loading="lazy"></div>
-      </div>
-
-      <div class="feature" id="robotic">
-        <div class="text">
-          <h3>Robotic cameras: a phone on a gimbal, or a PTZ <span class="tag">Experimental</span></h3>
-          <p>Put a phone on a Hohem iSteady X3 or MT3 and aim it from the dashboard, or press Follow and it keeps a face
-            in frame by itself. Save targets such as the pot or the guitar stand and send the camera there by voice.</p>
-          <p>A network PTZ camera sits beside them on the Operate page: take over either from a tablet with an Xbox
-            controller, aim, zoom and send it home. <a href="/cameras/">Which cameras, and what they cost →</a></p>
-        </div>
-        <div class="shot"><img src="/screenshots/05c-gimbal.png" width="333" height="3665" alt="A camera on a gimbal, following a face" loading="lazy"></div>
-      </div>
-
-      <div class="feature" id="face-blur">
-        <div class="text">
-          <h3>Faces blurred on the phone, before anything leaves it <span class="tag">Experimental</span></h3>
-          <p>For an audience camera, a congregation or a school event, the phone blurs every face before encoding, so no
-            unblurred copy exists anywhere. The computer can back it up, covering faces the phone missed.</p>
-          <p>It can still miss faces, so don't rely on it to hide anyone yet.</p>
-        </div>
-        <div class="shot"><img src="/screenshots/25-face-blur.png" width="1000" height="1962" alt="Face blur settings for a camera" loading="lazy"></div>
-      </div>
-
-      <div class="feature" id="heat">
-        <div class="text">
-          <h3>Heat treated as a first-class problem</h3>
-          <p>Each phone's temperature, trend and forecast against the planned show length, with runs compared side by
-            side. Clip-on Black Shark coolers are controlled over Bluetooth <span class="tag">Experimental</span>, and the
-            hubs that charge them can sit on Tapo smart plugs.</p>
-        </div>
-        <div class="shot"><img src="/screenshots/05-temperatures.png" width="1280" height="1308" alt="Temperatures, run by run" loading="lazy"></div>
+        <div class="shot"><img src="/screenshots/35-stage-shots-by-hand.png" width="1024" height="900" alt="Stage Shots: the cameras laid out as on the stage" loading="lazy"></div>
       </div>
 
       <div class="feature" id="sync">
         <div class="text">
-          <h3>Sync, sound and colour that match</h3>
-          <p>A hidden timing strip lines every phone's feed up to the frame; a network camera, which has none, is lined
-            up by what both pictures show. Calibrate sync lines each camera's sound up with its picture from a phone that
-            flashes and beeps. New, and still being tried: the manager checks lip sync again by itself from the room's
-            sound, every microphone can join in time as one mix, and the programme's sound can be levelled by itself.</p>
-          <p>A stage beacon, a spare phone on a stand whose screen glows softly, checks lip sync even during a show, and
-            <b>Do what is due from the stage beacon</b> lines up what it can at one press, with nobody on stage. Its first
-            runs at real cameras set a phone's lip sync to match the flashes and timed the programme mix and a PTZ camera;
-            it has not yet been through a show.</p>
-          <p>One page sets white balance and exposure on every phone, a network PTZ camera's too, and builds a LUT for
-            each camera. Before the show, one list says what is lined up, and the Pre-show calibration check walks one
-            person with one phone to whatever the beacon left.</p>
+          <h3>Keeping sync, sound and colour together</h3>
+          <p>Each phone marks its pictures with the time they were taken, and the manager lines them up by that, normally to within a frame or two on a good network. A network camera has no such mark, so it is timed by what its picture shows.</p>
+          <p><b>Calibrate sync</b> matches each camera's sound to its picture, using a phone that flashes and beeps. A <b>stage beacon</b>, a spare phone on a stand, can do much of this at one press before the show. The beacon and the automatic checks are new, and have not been through a show.</p>
+          <p>White balance and exposure are set from one page, which can also match each camera to a reference. Different phones get close rather than identical.</p>
         </div>
-        <div class="shot"><img src="/screenshots/07-colour.png" width="1280" height="1720" alt="The Colour page: matching every phone" loading="lazy"></div>
+        <div class="shot close"><img src="/screenshots/07-colour.png" width="1280" height="1720" alt="The Colour page: white balance, exposure and matching for every camera" loading="lazy"></div>
       </div>
 
       <div class="feature" id="recordings">
         <div class="text">
-          <h3>Recordings ready for the edit</h3>
-          <p>Switch on camera files and every programme recording comes with a file per camera, kept on the computer from
-            the streams as they arrive, plus the cuts as an EDL for Resolve, Premiere or Final Cut and each camera's LUT.
-            After each recording the manager checks the edit and the sound against a camera's file and says if either
-            is off. Phones can also record a sharper copy of their own, copied over and verified after the show, but
-            recording while streaming runs most phones too hot without a cooler: try it on your phones first.</p>
-          <p><b>The programme without OBS</b> <span class="tag">New</span>: MCVSAID's own programme engine places every
-            camera by the moment its picture was taken, so a camera whose Wi-Fi stalls freezes for a moment rather than
-            falling behind. It records the programme, lays the overlay on a 1080p live stream that reconnects by itself and
-            can go out through a network adapter of its own, and shows every camera and the programme's sound on the
-            dashboard. If it stops, it is started again within seconds and the recording carries on in a second part. OBS
-            can be closed, or kept open as the fallback. In a test it recorded six phones and a PTZ camera for three
-            hours while streaming to a Twitch channel, and the stream never dropped (its sound had short cuts, since
-            fixed); it has not yet been used at a show.</p>
+          <h3>Recordings for the edit</h3>
+          <p>With camera files on, each recording comes with a file per camera, the cuts as an EDL for Resolve, Premiere or Final Cut, and each camera's colour LUT. The files are the streams as they arrived, so their quality is the stream's.</p>
+          <p>Choose where recordings go, an external drive included. Phones can also record a sharper copy themselves, but doing that while streaming ran them too hot in our tests without a cooler.</p>
         </div>
-        <div class="shot"><img src="/screenshots/09-recordings-pc.png" width="1280" height="1113" alt="Recordings on the production computer" loading="lazy"></div>
+        <div class="shot close"><img src="/screenshots/09-recordings-pc.png" width="1280" height="1401" alt="Recordings on the production computer, with their camera files and edit lists" loading="lazy"></div>
+      </div>
+
+      <div class="feature" id="streaming">
+        <div class="text">
+          <h3>Live streaming, with or without OBS <span class="tag">New</span></h3>
+          <p>MCVSAID can make, record and stream the show with its own programme engine, or use OBS. Pick Twitch, YouTube, Facebook Live, Vimeo, Restream or another RTMP service, and a quality.</p>
+          <p>In one test the engine recorded six phones and a PTZ camera for three hours while streaming to Twitch at 1080p. The connection held, but the sound dropped out for about ten seconds in all. We have fixed the cause and checked it in shorter runs. It has not been used at a show, so rehearse with it and keep OBS as the fallback. The page that sets the stream up is newer still, and has not yet sent out a real stream.</p>
+        </div>
+        <div class="shot close"><img src="/screenshots/33-live-stream.png" width="1280" height="1459" alt="The Live stream page: where it goes, and its quality" loading="lazy"></div>
+      </div>
+
+      <div class="feature" id="heat">
+        <div class="text">
+          <h3>Watching the heat</h3>
+          <p>Phones that stream for hours get warm. Each one's temperature is charted, with an estimate of whether it will last the length of your show, and you can compare one run with another.</p>
+          <p>Clip-on Black Shark coolers can be controlled over Bluetooth, and their chargers switched through Tapo plugs. Both are experimental.</p>
+        </div>
+        <div class="shot close"><img src="/screenshots/05-temperatures.png" width="1280" height="1308" alt="Temperatures, one run beside another" loading="lazy"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="wrap">
+    <h2>The AI director, if you want it</h2>
+    <p class="sub">Optional, and off until you set it up. It runs on your own computer, which needs about 7 GB of graphics memory for it, or about 4 GB with a smaller model.</p>
+    <div class="features">
+
+      <div class="feature" id="director">
+        <div class="text">
+          <h3>A director that looks a few seconds ahead</h3>
+          <p>What viewers see runs a few seconds behind the room. In that time a vision model rates the pictures from every camera and picks one, so it can usually pass over an empty or blurred shot. It makes mistakes, and you can take over at any time.</p>
+          <p>You choose how much AI there is: none, which is the default, the vision model, or the model plus recognition of performers who have agreed to it.</p>
+        </div>
+        <div class="shot close"><img src="/screenshots/06-director.png" width="1280" height="3014" alt="The Director page: how shots are chosen" loading="lazy"></div>
+      </div>
+
+      <div class="feature" id="words">
+        <div class="text">
+          <h3>Guide it in plain words</h3>
+          <p>Give it a brief ("stay on whoever is singing"), then adjust during the show with Scene Chat: "less on the drums". It now asks a little later whether that was better, and lets you undo it. That part is new and has not been tried at a show.</p>
+          <p>In cooking and solo videos a host can also call a shot aloud, such as "cut to the overhead". Speech is recognised on the computer and what it hears is not kept. It sometimes mishears.</p>
+        </div>
+        <div class="shot close"><img src="/screenshots/24-scene-chat.png" width="1440" height="900" alt="Scene Chat beside the Show page" loading="lazy"></div>
       </div>
 
       <div class="feature" id="social-cuts">
         <div class="text">
-          <h3>Social cuts: the AI's edit, after the show <span class="tag">New</span></h3>
-          <p>One press turns a finished cooking show, podcast, panel, service or creator video into a cut for social
-            media: one unbroken run with nothing skipped, every word at normal speed and the waiting fast-forwarded. It
-            comes as a full version and a short one that keeps only what must be said, each in 16:9 and 9:16, with the
-            subtitles in a file beside it.</p>
-          <p>The pictures come from each camera's own file, and a second pass with the whole show heard catches what
-            the live director missed. Review it in an editor laid out like an editing program's, where any stretch can
-            be given another camera or pace; later cuts learn from what you change.</p>
-          <p>Made on the production computer, after the show, never during one. Tried on one real cooking show so far.</p>
+          <h3>Social cuts after the show <span class="tag">New</span></h3>
+          <p>For talking shows, it can draft a cut for social media: a full version with the waiting sped up and a shorter one, each in 16:9 and 9:16, with subtitles in a file alongside. You then review and change it in an editor.</p>
+          <p>Made on your computer after the show. Tried on one real cooking show so far.</p>
         </div>
-        <div class="shot"><img src="/screenshots/32-social-cuts.png" width="1280" height="1265" alt="Social cuts: a finished cooking show's full and short versions, ready for review" loading="lazy"></div>
+        <div class="shot close"><img src="/screenshots/32-social-cuts.png" width="1280" height="1265" alt="Social cuts: a finished cooking show's full and short versions, ready for review" loading="lazy"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="extras">
+  <div class="wrap">
+    <h2>Experimental extras</h2>
+    <p class="sub">These work in our tests, on the few models we have. Try them well before you count on them.</p>
+    <div class="features">
+
+      <div class="feature" id="robotic">
+        <div class="text">
+          <h3>Phones on gimbals, and PTZ cameras <span class="tag">Experimental</span></h3>
+          <p>Put a phone on a Hohem iSteady X3 or MT3 and aim it from the dashboard, or have it follow a face. You can save positions, such as the pot or the guitar stand, and send it back to them.</p>
+          <p>A network PTZ camera can be aimed and zoomed from the same page, with an Xbox controller if you like. Control has only been tried on one model. <a href="/cameras/">Which cameras, and what they cost →</a></p>
+        </div>
+        <div class="shot card"><img src="/screenshots/05c-gimbal.png" width="333" height="3719" alt="A camera on a gimbal, following a face" loading="lazy"></div>
+      </div>
+
+      <div class="feature" id="face-blur">
+        <div class="text">
+          <h3>Face blur on the phone <span class="tag">Experimental</span></h3>
+          <p>A phone can blur the faces it finds before its picture leaves it, for an audience camera or a school event. The computer can check for ones it missed.</p>
+          <p>It does miss faces, so don't rely on it to hide anyone.</p>
+        </div>
+        <div class="shot"><img src="/screenshots/25-face-blur.png" width="1000" height="2066" alt="Face blur settings for a camera" loading="lazy"></div>
       </div>
 
     </div>
@@ -183,9 +178,9 @@
 
 <section id="events">
   <div class="wrap">
-    <h2>Made for the kind of event you film</h2>
-    <p class="sub">Each kind of event has its own camera roles, pacing and way of choosing shots, and a set of its own
-      on the room map.</p>
+    <h2>Settings for different events</h2>
+    <p class="sub">Choosing the kind of event sets what the cameras are called, the pace of the cuts and what the AI looks
+      for. Cooking is the one we have used most.</p>
     <div class="events">
       <span>Live music</span><span>Church services</span><span>Podcasts and talk shows</span>
       <span>Panels and conferences</span><span>Theatre and comedy</span><span>Cooking shows</span>
@@ -194,19 +189,19 @@
     <div class="features after-events">
       <div class="feature">
         <div class="text">
-          <h3>Cooking: the recipe on screen when it matters</h3>
-          <p>Prep for the show turns a long recipe into short steps the cook can call out, and the recipe card goes on
-            screen always, at key moments, or only when asked.</p>
+          <h3>Cooking: follow the recipe</h3>
+          <p>Load a recipe and it is split into short steps the cook can call out. The recipe can be shown on screen all the
+            time, at key moments or only when asked.</p>
         </div>
-        <div class="shot"><img src="/screenshots/22-recipe.png" width="1280" height="900" alt="The Recipe page" loading="lazy"></div>
+        <div class="shot close"><img src="/screenshots/22-recipe.png" width="1280" height="900" alt="The Recipe page" loading="lazy"></div>
       </div>
       <div class="feature">
         <div class="text">
-          <h3>Karaoke night, run from the dashboard</h3>
+          <h3>Karaoke: a line of singers</h3>
           <p>Guests sign up from their phones with a QR code, the host calls up each singer, and the words go on a screen
-            facing them, lit as they are sung.</p>
+            facing them.</p>
         </div>
-        <div class="shot"><img src="/screenshots/31-karaoke.png" width="1280" height="1698" alt="The Karaoke page" loading="lazy"></div>
+        <div class="shot close"><img src="/screenshots/31-karaoke.png" width="1280" height="1698" alt="The Karaoke page" loading="lazy"></div>
       </div>
     </div>
   </div>
@@ -215,20 +210,17 @@
 <section id="more">
   <div class="wrap">
     <h2>And more</h2>
-    <div class="points">
-      <div class="point"><b>A teleprompter that follows the speaker</b><span>The script on a tablet beside the camera, the word being said lit as it is said: the recipe's steps in Cooking, lyrics at a concert, readings at worship.</span></div>
-      <div class="point"><b>Keys instead of calls</b><span>A remote control on a phone or tablet: one press puts a camera on air, or turns a gimbal camera to a saved angle and zoom and then cuts to it.</span></div>
-      <div class="point"><b>A host's back and forth</b><span>When a host looks into their camera the director cuts to them as they turn to it, and back to the shot it left when they look away.</span></div>
-      <div class="point"><b>Consenting performers, and nobody else</b><span>With recognition switched on, performers who have agreed are enrolled on the day, and a star gets priority on any camera.</span></div>
-      <div class="point"><b>Search: find the button, or ask how</b><span>Say what you are looking for in your own words and it opens the page and outlines it. With AI on, the model on your computer answers from the guide.</span></div>
-      <div class="point"><b>Every mixer channel, after the show</b><span>Each channel of the mixer lined up with the programme recording by its sound, ready to remix. New: tried on made-up recordings only.</span></div>
-      <div class="point"><b>Mount the phones once</b><span>Set them up, match their colour, update and fix them from a browser.</span></div>
-      <div class="point"><b>Everyone logs in as themselves</b><span>Each person has a role, and the audit log names who changed what.</span></div>
-      <div class="point"><b>Your show, your computer</b><span>It needs no cloud service, and your footage goes only where
-        you stream it. MCVSAID goes online by itself only to check for updates, from GitHub; otherwise only to fetch what
-        you ask for, such as an AI model or a recipe page.</span></div>
+    <div class="points three">
+      <div class="point"><b>Teleprompter</b><span>The script on a tablet beside the camera, moving along as you speak, or by hand.</span></div>
+      <div class="point"><b>Remote buttons</b><span>A page of buttons on a phone or tablet: each puts a camera on air, or sends a gimbal to a saved position first.</span></div>
+      <div class="point"><b>Get ready</b><span>One press before the show starts the phones and lines them up, then lists what is left for you to do. New.</span></div>
+      <div class="point"><b>Performer recognition, by consent</b><span>If you switch it on, performers who have agreed can be given priority. Nobody else is identified.</span></div>
+      <div class="point"><b>Search</b><span>Type what you are looking for and it opens the right page and points to it.</span></div>
+      <div class="point"><b>Mixer channels</b><span>Each channel of the mixing desk lined up with the recording afterwards. New: tried on made-up recordings only.</span></div>
+      <div class="point"><b>A login for each person</b><span>Each has a role, and a log shows who changed what.</span></div>
+      <div class="point"><b>Your own computer</b><span>There is no cloud service. By itself, MCVSAID goes online only to check for updates; otherwise it fetches what you ask for, such as an AI model.</span></div>
     </div>
-    <p class="onward"><a href="/cameras/">Choose your cameras →</a> · <a href="/limits/">What it needs, and what it doesn't do yet →</a> ·
+    <p class="onward"><a href="/cameras/">Choose your cameras →</a> · <a href="/limits/">What it needs, and its limits →</a> ·
       <a href="https://github.com/MCVSAID/mcvsaid-app">Every page of the dashboard, on GitHub →</a></p>
   </div>
 </section>
@@ -237,7 +229,7 @@
   <div class="wrap">
     <div class="cta">
       <h2>Try it, or join the private beta</h2>
-      <p class="sub" style="margin:0">The demo is the real dashboard with simulated cameras, in your browser. To join the
+      <p class="sub" style="margin:0">The demo is the dashboard with made-up cameras, in your browser. To join the
         beta, email <a href="mailto:beta@mcvsaid.com">beta@mcvsaid.com</a> with what you film, the computer you would use
         and the phones you could set aside.</p>
       <div class="actions">
@@ -252,7 +244,7 @@
 <footer>
   <div class="wrap">
     <span>© MCVSAID, the MultiCam Video Stream AI Director. Private beta, closed source. All rights reserved. NDI® is a registered trademark of Vizrt NDI AB. Other product names belong to their owners; MCVSAID is not affiliated with or endorsed by them. Visits are counted by Cloudflare Web Analytics, without cookies.</span>
-    <span><a href="https://demo.mcvsaid.com/">Demo</a> · <a href="/features/">Features</a> · <a href="/cameras/">Cameras</a> · <a href="/limits/">Limits</a> · <a href="/why/">Why MCVSAID</a> ·
+    <span><a href="https://demo.mcvsaid.com/">Demo</a> · <a href="/multi-camera-recording/">Basics</a> · <a href="/features/">Features</a> · <a href="/cameras/">Cameras</a> · <a href="/limits/">Limits</a> · <a href="/why/">Why MCVSAID</a> ·
       <a href="/recipes/">Recipes</a> · <a href="/timing-strip/">Camera makers</a> · <a href="https://github.com/MCVSAID/mcvsaid-app">Page by page</a> ·
       <a href="https://github.com/MCVSAID">GitHub</a> · <a href="/#security">Security</a> · <a href="mailto:hello@mcvsaid.com">hello@mcvsaid.com</a></span>
   </div>
