@@ -40,7 +40,7 @@
     <p class="lede">The everyday parts first, then the AI, then the experimental extras. Where something is new or
       barely tried, it says so. The pictures come from the demo, with made-up cameras.</p>
     <p class="jump"><a href="#show">Cameras</a> · <a href="#stage-shots">Stage Shots</a> · <a href="#sync">Sync, sound and colour</a> ·
-      <a href="#recordings">Recordings</a> · <a href="#streaming">Streaming</a> · <a href="#heat">Heat</a> ·
+      <a href="#recordings">Recordings</a> · <a href="#multicam">Multicam timeline</a> · <a href="#streaming">Streaming</a> · <a href="#heat">Heat</a> ·
       <a href="#director">The AI director</a> · <a href="#words">Plain words</a> · <a href="#social-cuts">Social cuts</a> ·
       <a href="#robotic">Gimbals and PTZ</a> · <a href="#face-blur">Face blur</a> · <a href="#events">Events</a> · <a href="#more">And more</a></p>
   </div>
@@ -58,7 +58,7 @@
           <p>Arm, start and stop the cameras together. One line says whether the computer, the network and every phone are ready, and what to do about anything that isn't.</p>
           <p>A factory-reset phone scans a code and joins, with no cable. After that it tries to look after itself: it restarts a frozen picture, rejoins Wi-Fi and, on phones that allow it, stops charging short of full.</p>
         </div>
-        <div class="shot close"><img src="/screenshots/01-show.png" width="1280" height="1818" alt="The Show page: the picture going out, every camera, and how the shots are being chosen" loading="lazy"></div>
+        <div class="shot close"><img src="/screenshots/01-show.png" width="1280" height="1024" alt="The Live page: the picture going out, every camera, and how the shots are being chosen" loading="lazy"></div>
       </div>
 
       <div class="feature" id="stage-shots">
@@ -83,10 +83,20 @@
       <div class="feature" id="recordings">
         <div class="text">
           <h3>Recordings for the edit</h3>
-          <p>With camera files on, each recording comes with a file per camera, the cuts as an EDL for Resolve or Premiere, a multicam timeline for Final Cut, Premiere or Resolve (new, and not yet tried in those editors), and each camera's colour LUT. The files are the streams as they arrived, so their quality is the stream's.</p>
+          <p>With camera files on, each recording comes with a file per camera, the cuts as an EDL for Resolve or Premiere, a <a href="#multicam">multicam timeline</a>, and each camera's colour LUT. The files are the streams as they arrived, so their quality is the stream's.</p>
           <p>Choose where recordings go, an external drive included. Phones can also record a sharper copy themselves, but doing that while streaming ran them too hot in our tests without a cooler.</p>
         </div>
-        <div class="shot close"><img src="/screenshots/09-recordings-pc.png" width="1280" height="1401" alt="Recordings on the production computer, with their camera files and edit lists" loading="lazy"></div>
+        <div class="shot close"><img src="/screenshots/09-recordings-pc.png" width="1280" height="1442" alt="Recordings on the production computer, with their camera files and edit lists" loading="lazy"></div>
+      </div>
+
+      <div class="feature" id="multicam">
+        <div class="text">
+          <h3>Every angle in sync on one timeline <span class="tag">New</span></h3>
+          <p><b>Shows recorded with MCVSAID.</b> Each phone's file is placed by the time marked in its pictures, and kept in step to the end even if its clock runs fast or slow. When we checked two real recordings of six phones, 37 and 46 minutes long, every phone was within 39 ms of the group's midpoint, little more than a frame, at the end as at the start.</p>
+          <p><b>Footage from other cameras.</b> Give it a folder of files per camera and the sound desk's recording. It lines them up by their sound, corrects drifting clocks and checks picture against sound to about a frame. Then it makes a first cut with split screens, close-ups and mastered sound, asks you about the moments it isn't sure of, and lets you change any shot. The cameras must have recorded sound, and their files must be named by the camera's clock.</p>
+          <p>Either way you get a timeline of the original files for Final Cut Pro, Premiere Pro and DaVinci Resolve. We haven't opened one in those editors yet. Imported footage has been tried on one real two-hour show with three cameras.</p>
+        </div>
+        <div class="shot timeline"><svg viewBox="0 0 600 178" role="img" aria-label="A drawing of the timeline: the sound recording along the top, files from three cameras placed in time under it, and the finished cut between them along the bottom"><text x="0" y="36">Sound</text><path class="wave" d="M120 29V35M126 29V35M132 27V37M138 27V37M144 26V38M150 24V40M156 21V43M162 21V43M168 21V43M174 24V40M180 22V42M186 24V40M192 25V39M198 26V38M204 26V38M210 24V40M216 26V38M222 27V37M228 29V35M234 30V34M240 29V35M246 27V37M252 25V39M258 24V40M264 22V42M270 25V39M276 22V42M282 21V43M288 22V42M294 24V40M300 22V42M306 25V39M312 21V43M318 22V42M324 25V39M330 27V37M336 26V38M342 28V36M348 30V34M354 29V35M360 28V36M366 27V37M372 25V39M378 25V39M384 25V39M390 24V40M396 21V43M402 25V39M408 25V39M414 21V43M420 24V40M426 23V41M432 24V40M438 25V39M444 24V40M450 28V36M456 28V36M462 30V34M468 29V35M474 28V36M480 27V37M486 25V39M492 25V39M498 24V40M504 21V43M510 25V39M516 25V39M522 24V40M528 21V43M534 22V42M540 24V40M546 24V40M552 26V38M558 25V39M564 28V36M570 27V37M576 29V35M582 30V34M588 28V36"/><text x="0" y="72">Camera 1</text><rect class="a" x="120" y="58" width="130" height="20" rx="3"/><rect class="a" x="256" y="58" width="334" height="20" rx="3"/><text x="0" y="100">Camera 2</text><rect class="b" x="146" y="86" width="244" height="20" rx="3"/><rect class="b" x="396" y="86" width="194" height="20" rx="3"/><text x="0" y="128">Camera 3</text><rect class="c" x="120" y="114" width="210" height="20" rx="3"/><rect class="c" x="352" y="114" width="214" height="20" rx="3"/><text x="0" y="163">The cut</text><rect class="a" x="120" y="146" width="84" height="24" rx="3"/><rect class="b" x="206" y="146" width="64" height="24" rx="3"/><rect class="c" x="272" y="146" width="48" height="24" rx="3"/><rect class="a" x="322" y="146" width="96" height="24" rx="3"/><rect class="b" x="420" y="146" width="64" height="24" rx="3"/><rect class="c" x="486" y="146" width="52" height="24" rx="3"/><rect class="a" x="540" y="146" width="48" height="24" rx="3"/></svg></div>
       </div>
 
       <div class="feature" id="streaming">
@@ -95,7 +105,7 @@
           <p>MCVSAID can make, record and stream the show with its own programme engine, or use OBS. Pick Twitch, YouTube, Facebook Live, Vimeo, Restream or another RTMP service, and a quality.</p>
           <p>In one test the engine recorded six phones and a PTZ camera for three hours while streaming to Twitch at 1080p. The connection held, but the sound dropped out for about ten seconds in all. We have fixed the cause and checked it in shorter runs. It has not been used at a show, so rehearse with it and keep OBS as the fallback. The page that sets the stream up is newer still, and has not yet sent out a real stream.</p>
         </div>
-        <div class="shot close"><img src="/screenshots/33-live-stream.png" width="1280" height="1459" alt="The Live stream page: where it goes, and its quality" loading="lazy"></div>
+        <div class="shot close"><img src="/screenshots/33-live-stream.png" width="1280" height="1482" alt="The Live stream page: where it goes, and its quality" loading="lazy"></div>
       </div>
 
       <div class="feature" id="heat">
@@ -104,7 +114,7 @@
           <p>Phones that stream for hours get warm. Each one's temperature is charted, with an estimate of whether it will last the length of your show, and you can compare one run with another.</p>
           <p>Clip-on Black Shark coolers can be controlled over Bluetooth, and their chargers switched through Tapo plugs. Both are experimental.</p>
         </div>
-        <div class="shot close"><img src="/screenshots/05-temperatures.png" width="1280" height="1308" alt="Temperatures, one run beside another" loading="lazy"></div>
+        <div class="shot close"><img src="/screenshots/05-temperatures.png" width="1280" height="1374" alt="Temperatures, one run beside another" loading="lazy"></div>
       </div>
 
     </div>
@@ -123,7 +133,7 @@
           <p>What viewers see runs a few seconds behind the room. In that time a vision model rates the pictures from every camera and picks one, so it can usually pass over an empty or blurred shot. It makes mistakes, and you can take over at any time.</p>
           <p>You choose how much AI there is: none, which is the default, the vision model, or the model plus recognition of performers who have agreed to it.</p>
         </div>
-        <div class="shot close"><img src="/screenshots/06-director.png" width="1280" height="3014" alt="The Director page: how shots are chosen" loading="lazy"></div>
+        <div class="shot close"><img src="/screenshots/06-director.png" width="1280" height="1171" alt="The Director page: how shots are chosen" loading="lazy"></div>
       </div>
 
       <div class="feature" id="words">
@@ -132,16 +142,16 @@
           <p>Give it a brief ("stay on whoever is singing"), then adjust during the show with Scene Chat: "less on the drums". It now asks a little later whether that was better, and lets you undo it. That part is new and has not been tried at a show.</p>
           <p>In cooking and solo videos a host can also call a shot aloud, such as "cut to the overhead". Speech is recognised on the computer and what it hears is not kept. It sometimes mishears.</p>
         </div>
-        <div class="shot close"><img src="/screenshots/24-scene-chat.png" width="1440" height="900" alt="Scene Chat beside the Show page" loading="lazy"></div>
+        <div class="shot close"><img src="/screenshots/24-scene-chat.png" width="1440" height="900" alt="Scene Chat beside the Live page" loading="lazy"></div>
       </div>
 
       <div class="feature" id="social-cuts">
         <div class="text">
           <h3>Social cuts after the show <span class="tag">New</span></h3>
-          <p>For talking shows, it can draft a cut for social media: a full version with the waiting sped up and a shorter one, each in 16:9 and 9:16, with subtitles in a file alongside. You then review and change it in an editor.</p>
+          <p>For talking shows, it can draft a cut for social media: a full version with the waiting sped up and a shorter one, each in 16:9 and 9:16, with subtitles in a file alongside. You then review and change it in an editor, with undo.</p>
           <p>Made on your computer after the show. Tried on one real cooking show so far.</p>
         </div>
-        <div class="shot close"><img src="/screenshots/32-social-cuts.png" width="1280" height="1265" alt="Social cuts: a finished cooking show's full and short versions, ready for review" loading="lazy"></div>
+        <div class="shot close"><img src="/screenshots/32-social-cuts.png" width="1280" height="1288" alt="Social cuts: a finished cooking show's full and short versions, ready for review" loading="lazy"></div>
       </div>
 
     </div>
@@ -160,7 +170,7 @@
           <p>Put a phone on a Hohem iSteady X3 or MT3 and aim it from the dashboard, or have it follow a face. You can save positions, such as the pot or the guitar stand, and send it back to them.</p>
           <p>A network PTZ camera can be aimed and zoomed from the same page, with an Xbox controller if you like. Control has only been tried on one model. <a href="/cameras/">Which cameras, and what they cost →</a></p>
         </div>
-        <div class="shot card"><img src="/screenshots/05c-gimbal.png" width="333" height="3719" alt="A camera on a gimbal, following a face" loading="lazy"></div>
+        <div class="shot card"><img src="/screenshots/05c-gimbal.png" width="1000" height="2327" alt="A camera on a gimbal, following a face" loading="lazy"></div>
       </div>
 
       <div class="feature" id="face-blur">
@@ -201,7 +211,7 @@
           <p>Guests sign up from their phones with a QR code, the host calls up each singer, and the words go on a screen
             facing them.</p>
         </div>
-        <div class="shot close"><img src="/screenshots/31-karaoke.png" width="1280" height="1698" alt="The Karaoke page" loading="lazy"></div>
+        <div class="shot close"><img src="/screenshots/31-karaoke.png" width="1280" height="1721" alt="The Karaoke page" loading="lazy"></div>
       </div>
     </div>
   </div>
@@ -213,10 +223,11 @@
     <div class="points three">
       <div class="point"><b>Teleprompter</b><span>The script on a tablet beside the camera, moving along as you speak, or by hand.</span></div>
       <div class="point"><b>Remote buttons</b><span>A page of buttons on a phone or tablet: each puts a camera on air, or sends a gimbal to a saved position first.</span></div>
-      <div class="point"><b>Get ready</b><span>One press before the show starts the phones and lines them up, then lists what is left for you to do. New.</span></div>
+      <div class="point"><b>Show days</b><span>Plan a show ahead and load it on the day. Get ready starts and lines up the phones; End show stops everything in order. New: End show hasn't been tried with real phones.</span></div>
+      <div class="point"><b>Credits</b><span>Performers and crew named on social cuts and on a copy of the show, in fifteen styles or your own branding. New: not yet used on a real show recorded with MCVSAID.</span></div>
       <div class="point"><b>Performer recognition, by consent</b><span>If you switch it on, performers who have agreed can be given priority. Nobody else is identified.</span></div>
-      <div class="point"><b>Search</b><span>Type what you are looking for and it opens the right page and points to it.</span></div>
-      <div class="point"><b>Mixer channels</b><span>Each channel of the mixing desk lined up with the recording afterwards. New: tried on made-up recordings only.</span></div>
+      <div class="point"><b>Search</b><span>Type what you are looking for and it opens the right page, or finds the answer in the show and troubleshooting guides.</span></div>
+      <div class="point"><b>Mixer channels</b><span>The mixing desk's channels balanced for the stream by themselves, and each lined up with the recording afterwards. New: tried on made-up sound only.</span></div>
       <div class="point"><b>A login for each person</b><span>Each has a role, and a log shows who changed what.</span></div>
       <div class="point"><b>Your own computer</b><span>There is no cloud service. By itself, MCVSAID goes online only to check for updates; otherwise it fetches what you ask for, such as an AI model.</span></div>
     </div>

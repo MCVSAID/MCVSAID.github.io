@@ -249,3 +249,12 @@ a:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); outli
   .flow { grid-template-columns: 1fr; gap: 40px; }
   .flow li + li::before { content: "\2193"; left: 0; width: 100%; top: -21px; }
 }
+
+/* The drawing of the multicam timeline (index.html and features.html): the sound, the cameras' files in time, the cut. */
+.shot.timeline { padding: 26px 24px; }
+.timeline svg { display: block; width: 100%; height: auto; }
+.timeline text { fill: var(--muted); font-size: 15px; }
+.timeline .wave { stroke: var(--muted); stroke-width: 2.4; stroke-linecap: round; fill: none; }
+.timeline .a { fill: var(--accent); }
+.timeline .b { fill: var(--accent); opacity: .6; }
+.timeline .c { fill: var(--accent); opacity: .32; }
