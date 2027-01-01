@@ -48,7 +48,7 @@ nav.links a.button { color: var(--accent-ink); }
   nav.links a:not(.button) { order: 3; font-size: 14px; padding: 2px 0 11px; }
   header.top .brand { flex: 1; min-width: 0; }
 }
-@media (max-width: 360px) { header.top .wrap { column-gap: 12px; } }
+@media (max-width: 389px) { header.top .wrap { column-gap: 12px; } }
 
 .button { display: inline-block; background: var(--accent); color: var(--accent-ink); text-decoration: none;
   padding: 10px 18px; border-radius: 10px; font-weight: 650; font-size: 15px; border: 1px solid var(--accent); }
@@ -225,7 +225,7 @@ a.point b { color: var(--ink); }
 .questions { grid-template-columns: 1fr 1fr; gap: 28px 48px; margin-top: 28px; }
 .questions h3 { margin: 0 0 4px; font-size: 18px; }
 .questions p { margin: 0; color: var(--muted); }
-section h2 + .points, section h2 + .steps, section h2 + .features { margin-top: 28px; }
+section h2 + .points, section h2 + .steps, section h2 + .features, section h2 + .honest { margin-top: 28px; }
 /* A dashboard picture shown closer, past its side bar, so its words can be read */
 .feature .shot.close { height: 400px; }
 .feature .shot.close img { width: 122%; max-width: none; min-height: 100%; max-height: none; margin-left: -22%; object-position: top right; }
@@ -258,3 +258,13 @@ a:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); outli
 .timeline .a { fill: var(--accent); }
 .timeline .b { fill: var(--accent); opacity: .6; }
 .timeline .c { fill: var(--accent); opacity: .32; }
+/* The bands' page: what can be had from one show, side by side; on a narrow screen it scrolls under its first column */
+.offers { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.offers table { border-collapse: separate; border-spacing: 0; font-size: 15px; min-width: 860px; width: 100%; table-layout: fixed; }
+.offers th, .offers td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+.offers td { color: var(--muted); }
+.offers thead th { background: var(--tag); font-size: 16px; }
+.offers th:first-child { position: sticky; left: 0; background: var(--tag); width: 17%; font-size: 14px; }
+.offers tbody tr:last-child > * { border-bottom: 0; }
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 820px) { .offers table { min-width: 720px; } .offers th:first-child { width: 120px; } }
